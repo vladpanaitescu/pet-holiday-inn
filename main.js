@@ -354,7 +354,7 @@
   const err = $(".form__err", form);
   const bad = (el, on) => el.closest(".field, .consent, .seg")?.classList.toggle("is-bad", on);
 
-  // Afecțiuni: la „Da” cerem detalii și arătăm ce tratamente putem administra
+  // Afecțiuni: la „Da” cerem detalii
   const med = $(".med", form), medTxt = form.afectiuni_detalii;
   const syncMed = () => {
     const yes = form.afectiuni.value === "Da";
@@ -400,7 +400,6 @@
       `*Perioada:* ${d(v("checkin"))} – ${d(v("checkout"))}${nights > 0 ? ` (${nights} ${nights === 1 ? "noapte" : "nopți"})` : ""}`,
     ];
     if (nights > 0 && price) lines.push(`*Estimare:* ≈ ${nights * price} lei (avans ${Math.min(nights, 2) * price} lei)`);
-    lines.push(`*Pet Taxi:* ${form.pet_taxi.checked ? "Da" : "Nu"}`);
     lines.push(`*Afecțiuni / tratament:* ${v("afectiuni")}${v("afectiuni") === "Da" && v("afectiuni_detalii") ? " – " + v("afectiuni_detalii") : ""}`);
     if (v("animal") === "Câine" && v("sociabil")) lines.push(`*Se înțelege cu alți câini:* ${v("sociabil")}`);
     if (v("telefon_urgenta")) lines.push(`*Telefon urgențe:* ${v("telefon_urgenta")}`);

@@ -15,8 +15,7 @@ $f = fn($k) => trim(strip_tags($_POST[$k] ?? ''));
 $data = [
     'Nume' => $f('nume'), 'Telefon' => $f('telefon'), 'Email' => $f('email'),
     'Animal' => $f('animal'), 'Nume animal' => $f('nume_animal'), 'Cabana' => $f('cabana'),
-    'Check-in' => $f('checkin'), 'Check-out' => $f('checkout'), 'Pet Taxi' => $f('pet_taxi') ?: 'Nu',
-    'Afectiuni / tratament' => $f('afectiuni') . ($f('afectiuni_detalii') ? ' - ' . $f('afectiuni_detalii') : ''),
+    'Check-in' => $f('checkin'), 'Check-out' => $f('checkout'), 'Afectiuni / tratament' => $f('afectiuni') . ($f('afectiuni_detalii') ? ' - ' . $f('afectiuni_detalii') : ''),
     'Se intelege cu alti caini' => $f('sociabil') ?: '-',
     'Telefon urgente' => $f('telefon_urgenta') ?: '-',
     'Mesaj' => $f('mesaj'),

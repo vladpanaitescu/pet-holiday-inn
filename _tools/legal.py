@@ -104,7 +104,7 @@ T = [
     ("furnizor", "Cine suntem", IDENT + """
         <p>Site-ul petholidayinn.ro și serviciile de cazare pentru animale de companie „Pet Holiday” sunt oferite de societatea de mai sus (denumită în continuare „Pet Holiday” sau „noi”). Persoana care solicită o rezervare este denumită „clientul” sau „proprietarul”.</p>"""),
     ("obiect", "Ce se aplică", """
-        <p>Acești termeni stabilesc condițiile de folosire a site-ului și modul în care se fac rezervările pentru serviciile Pet Holiday: cazare pentru câini și pisici, administrarea tratamentelor și serviciul Pet Taxi.</p>
+        <p>Acești termeni stabilesc condițiile de folosire a site-ului și modul în care se fac rezervările pentru serviciile Pet Holiday: cazare pentru câini și pisici. Solicitările speciale (tratamente, îngrijire suplimentară, ajutor cu transportul) se discută individual, telefonic, înainte de confirmarea rezervării.</p>
         <p>Condițiile concrete ale cazării (vaccinuri și acte obligatorii, ce trebuie adus, tratamente, comportament, anulare, program, supraveghere și situații de urgență) sunt descrise în <a href="regulament.html">Regulamentul de cazare</a>, care face parte integrantă din acești termeni.</p>"""),
     ("rezervare", "Cum se face o rezervare", """
         <ul>
@@ -115,7 +115,7 @@ T = [
     ("preturi", "Prețuri și plată", """
         <p>Tarifele sunt cele afișate pe site și în Regulament, exprimate în lei, pentru fiecare noapte de cazare. Estimarea afișată în formular este orientativă; suma finală este cea comunicată la confirmarea rezervării.</p>
         <p>Pentru confirmare se achită un avans egal cu contravaloarea primelor două nopți (sau a unei nopți, dacă rezervarea este pentru o singură noapte). Restul se achită la check-in sau la check-out, conform celor stabilite la confirmare. Modalitatea de plată (numerar, transfer bancar sau alta disponibilă) se comunică la confirmarea rezervării.</p>
-        <p>Serviciile suplimentare (administrarea tratamentelor, Pet Taxi, sosire sau plecare în afara intervalelor standard) se taxează conform tarifelor din Regulament.</p>"""),
+        <p>Sosirea sau plecarea în afara intervalelor standard se taxează conform Regulamentului. Pentru solicitările speciale discutate individual, costul, dacă există, se comunică telefonic, înainte de confirmarea rezervării.</p>"""),
     ("anulare", "Anulare și dreptul de retragere", """
         <p>Anularea, modificarea sau neprezentarea sunt tratate conform secțiunii 7 din <a href="regulament.html#anulare">Regulament</a>: avansul este nerambursabil și nu poate fi reportat.</p>
         <div class="callout"><p>Serviciile Pet Holiday sunt servicii de cazare prestate la o dată sau într-o perioadă determinată. Conform art. 16 lit. l) din OUG nr. 34/2014 privind drepturile consumatorilor, <b>dreptul de retragere de 14 zile nu se aplică</b> acestor servicii.</p></div>"""),
@@ -152,7 +152,7 @@ C = [
     ("date", "Ce date prelucrăm", """
         <ul>
           <li><b>Date de identificare și contact:</b> nume, telefon, e-mail, iar opțional telefonul unei persoane desemnate pentru urgențe;</li>
-          <li><b>Date despre rezervare:</b> perioada, tipul de cazare, serviciile suplimentare (de ex. Pet Taxi și adresa de preluare), plăți;</li>
+          <li><b>Date despre rezervare:</b> perioada, tipul de cazare, solicitările speciale discutate cu noi, plăți;</li>
           <li><b>Date despre animal:</b> specie, nume, rasă, vârstă, vaccinuri și deparazitări, afecțiuni și tratamente, comportament. Acestea privesc animalul, nu persoana, dar le tratăm cu aceeași grijă;</li>
           <li><b>Mesajele</b> pe care ni le trimiteți pe WhatsApp, telefon sau e-mail.</li>
         </ul>
@@ -160,7 +160,7 @@ C = [
     ("scop", "De ce și pe ce temei", """
         <ul>
           <li><b>Pentru a răspunde cererii și a pregăti rezervarea</b> – demersuri înainte de încheierea contractului (art. 6 alin. 1 lit. b GDPR);</li>
-          <li><b>Pentru prestarea serviciului</b> (cazare, tratamente, Pet Taxi, contactarea dumneavoastră în caz de urgență) – executarea contractului (art. 6 alin. 1 lit. b);</li>
+          <li><b>Pentru prestarea serviciului</b> (cazare, solicitări speciale convenite, contactarea dumneavoastră în caz de urgență) – executarea contractului (art. 6 alin. 1 lit. b);</li>
           <li><b>Pentru facturare și evidențe contabile</b> – obligație legală (art. 6 alin. 1 lit. c);</li>
           <li><b>Pentru apărarea drepturilor noastre</b> în caz de litigiu – interes legitim (art. 6 alin. 1 lit. f).</li>
         </ul>
